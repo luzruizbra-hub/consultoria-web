@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoría Empresarial y Estratégica | Luz Yenai Ruiz Bravo</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">LR<span>Consultoría</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#contacto" class="btn-primary-small">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Estrategias sólidas para el <span>éxito empresarial</span></h1>
+            <p>Soy Luz Yenai Ruiz Bravo, profesional en Administración de Empresas. Transformamos los desafíos de tu negocio en oportunidades de crecimiento rentable y sostenible.</p>
+            <a href="#contacto" class="btn-primary">Agenda una asesoría <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <div class="glass-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>+120%</h3>
+                <p>Crecimiento promedio</p>
+            </div>
+            <!-- Utilizaremos un gradiente decorativo en CSS para simular la imagen o usaremos una imagen genérica premium -->
+        </div>
+    </header>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="services">
+        <div class="section-title">
+            <h2>Mi Portafolio de Servicios</h2>
+            <p>Soluciones integrales de administración de empresas adaptadas a las necesidades de tu organización.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-lightbulb"></i></div>
+                <h3>Planeación Estratégica</h3>
+                <p>Diseño e implementación de planes de negocio a corto, mediano y largo plazo para asegurar el cumplimiento de metas corporativas.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-coins"></i></div>
+                <h3>Optimización Financiera</h3>
+                <p>Análisis de costos, presupuestos y flujo de caja para maximizar la rentabilidad y reducir gastos operativos innecesarios.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-users-gear"></i></div>
+                <h3>Gestión del Talento</h3>
+                <p>Estrategias de desarrollo organizacional, mejora del clima laboral y estructuración de equipos de alto rendimiento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre mí Section -->
+    <section id="sobre-mi" class="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Conoce a tu Consultora</h2>
+                <p>Como profesional en <strong>Administración de Empresas</strong>, mi pasión es ayudar a emprendedores y empresas a estructurar sus procesos y escalar sus operaciones de manera inteligente.</p>
+                <p>Con un enfoque basado en datos y metodologías ágiles, ofrezco consultoría personalizada que se traduce en resultados medibles. Mi objetivo es ser la aliada estratégica que tu empresa necesita para dar el siguiente paso.</p>
+                <ul class="skills-list">
+                    <li><i class="fa-solid fa-check"></i> Análisis de Datos</li>
+                    <li><i class="fa-solid fa-check"></i> Liderazgo de Proyectos</li>
+                    <li><i class="fa-solid fa-check"></i> Innovación Corporativa</li>
+                </ul>
+            </div>
+            <div class="about-visual">
+                <div class="shape-blob"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section (Formulario hacia Google Drive) -->
+    <section id="contacto" class="contact">
+        <div class="contact-wrapper glass-panel">
+            <div class="contact-info">
+                <h2>Impulsa tu negocio hoy</h2>
+                <p>Déjame tus datos y me pondré en contacto contigo para una evaluación inicial sin costo.</p>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>luz.ruizbra@cun.edu.co</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Medellín, Colombia</span>
+                </div>
+            </div>
+            <div class="contact-form">
+                <!-- El ID gform será usado por JavaScript -->
+                <form id="gform" method="POST" action="">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Nombre de la Empresa</label>
+                        <input type="text" id="empresa" name="empresa" required placeholder="Ej. Corporación XYZ">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de Interés</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="Planeacion Estrategica">Planeación Estratégica</option>
+                            <option value="Optimizacion Financiera">Optimización Financiera</option>
+                            <option value="Gestion del Talento">Gestión del Talento</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje (Opcional)</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame brevemente sobre tu empresa..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit" id="submit-btn">
+                        <span>Enviar Solicitud</span>
+                        <div class="loader" id="loader" style="display: none;"></div>
+                    </button>
+                    <!-- Mensaje de éxito o error -->
+                    <div id="form-message" class="form-message" style="display: none;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Luz Yenai Ruiz Bravo - Consultoría Empresarial. Proyecto Universitario CUN.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
